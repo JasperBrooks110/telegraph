@@ -1,0 +1,42 @@
+identity:
+  name: "telegraph"
+  author: "yebo"
+  label:
+    en_US: "telegraph"
+    zh_Hans: "telegraph"
+    pt_BR: "telegraph"
+description:
+  human:
+    en_US: "A Telegraph plugin that allows you to publish your content easily"
+    zh_Hans: "A Telegraph plugin that allows you to publish your content easily"
+    pt_BR: "A Telegraph plugin that allows you to publish your content easily"
+  llm: "A Telegraph plugin that allows you to publish your content easily"
+parameters:
+  - name: query
+    type: string
+    required: true
+    label:
+      en_US: Query string
+      zh_Hans: 查询语句
+      pt_BR: Query string
+    human_description:
+      en_US: "A Telegraph plugin that allows you to publish your content easily"
+      zh_Hans: "A Telegraph plugin that allows you to publish your content easily"
+      pt_BR: "A Telegraph plugin that allows you to publish your content easily"
+    llm_description: "A Telegraph plugin that allows you to publish your content easily"
+    form: llm
+  - name: chat_model
+    type: model-selector 
+    scope: llm
+    required: true
+    label:
+      en_US: llm # 
+      zh_Hans: 大模型 # 
+    human_description: # 
+      en_US: The large language model to use for the query.
+      zh_Hans: 用于执行查询的大语言模型。
+    llm_description: The large language model to use for the query.
+    form: form 
+extra:
+  python:
+    source: tools/telegraph.py
